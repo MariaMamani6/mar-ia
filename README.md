@@ -1,36 +1,72 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 📖 mar-ia
 
-## Getting Started
+Portafolio web interactivo con diseño de cuento de hadas y animaciones mágicas.
 
-First, run the development server:
+
+## 🚀 Tech Stack
+
+- **Next.js 15** - Framework React
+- **TypeScript** - Tipado estático
+- **Tailwind CSS** - Estilos
+- **Framer Motion** - Animaciones
+
+## 📦 Instalación
 
 ```bash
+# Instalar dependencias
+npm install
+
+# Ejecutar en desarrollo
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+
+# Build para producción
+npm run build
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## 📂 Estructura
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+```
+mar-ia/
+├── app/              # Páginas y layouts
+├── components/       # Componentes React
+├── public/          # Archivos estáticos
+│   ├── maria.png   # Avatar
+│   └── sit.png     # Favicon
+└── tailwind.config.ts
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## 🎨 Secciones
 
-## Learn More
+- **Hero** - Presentación con avatar holográfico
+- **Projects** - 6 proyectos destacados
+- **Experience** - Timeline de experiencia laboral
+- **Skills** - Habilidades técnicas
+- **Contact** - Links de contacto
 
-To learn more about Next.js, take a look at the following resources:
+## 🌐 Deployment
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+Este proyecto está optimizado para Vercel:
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+1. Push a GitHub
+2. Importar en Vercel
+3. Deploy automático
 
-## Deploy on Vercel
+## 📝 Personalización
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+### Agregar proyectos
+Edita `components/ProjectsSection.tsx`
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+### Cambiar colores
+Edita `tailwind.config.ts`
+
+### Actualizar información
+Edita los componentes en `components/`
+
+## 📧 Contacto
+
+**Maria Elena Mamani**
+- GitHub: [@MariaMamani6](https://github.com/MariaMamani6)
+- LinkedIn: [Maria Elena Mamani](https://www.linkedin.com/in/maria-elena-mamani-herrera/)
+- Email: mamani.herrera6@gmail.com
+
+---
